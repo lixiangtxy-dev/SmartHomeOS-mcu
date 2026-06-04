@@ -1,0 +1,14 @@
+# MRS 编译生成的中间文件和输出文件
+obj/
+bin/
+*.lst
+*.map
+*.hex
+*.bin
+*.elf
+*.d
+*.o
+
+# IDE 自身的临时配置（可选保留或忽略，建议忽略用户相关的临时缓存）
+.settings/
+*.launch
